@@ -1,0 +1,7 @@
+{
+  "features": "caracteres",
+  "classifieur": "svm",
+  "C": 0.3,
+  "prep": "brut",
+  "macroF1_val": 0.9555
+}

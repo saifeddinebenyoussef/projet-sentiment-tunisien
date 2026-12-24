@@ -1,0 +1,4 @@
+=== Quasi-doublons : tsac (test = 2778) — macro-F1 total = 0.9482
+similarité ≥ 0.9:   78 phrases (2.8%) | macro-F1 sans elles = 0.9470
+similarité ≥ 0.8:  218 phrases (7.8%) | macro-F1 sans elles = 0.9441
+similarité ≥ 0.7:  492 phrases (17.7%) | macro-F1 sans elles = 0.9387

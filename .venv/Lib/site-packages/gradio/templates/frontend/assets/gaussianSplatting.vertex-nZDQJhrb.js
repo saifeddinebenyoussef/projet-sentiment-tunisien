@@ -1,0 +1,1 @@
+import{t as e}from"./splatFileLoader-BD-gDNaW.js";export{e as gaussianSplattingVertexShaderWGSL};

@@ -1,0 +1,7 @@
+{
+  "features": "mots+caracteres",
+  "classifieur": "logreg",
+  "C": 10.0,
+  "prep": "norm",
+  "macroF1_val": 0.8088
+}

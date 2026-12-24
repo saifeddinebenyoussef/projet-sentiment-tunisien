@@ -1,0 +1,11 @@
+{
+  "model": "tsac_majoritaire",
+  "test": "tsac",
+  "n": 2778,
+  "macroF1": 0.3349,
+  "IC95": [
+    0.327,
+    0.3425
+  ],
+  "accuracy": 0.5036
+}

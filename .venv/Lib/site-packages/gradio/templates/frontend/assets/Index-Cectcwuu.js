@@ -1,0 +1,1 @@
+import{Gt as e,Wt as t,ht as n,i as r}from"./index-BcP14-_Z.js";import{n as i}from"./src-B5N9pOjJ.js";import"./core-D7Z7AU2Y.js";var a=new Set([`$$slots`,`$$events`,`$$legacy`]);function o(o,s){e(s,!0);let c=new i(r(s,a));n(()=>{c.props.value&&c.dispatch(`change`)}),t()}export{o as default};

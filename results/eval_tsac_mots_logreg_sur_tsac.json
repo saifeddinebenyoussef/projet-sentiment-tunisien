@@ -1,0 +1,11 @@
+{
+  "model": "tsac_mots_logreg",
+  "test": "tsac",
+  "n": 2778,
+  "macroF1": 0.9024,
+  "IC95": [
+    0.8913,
+    0.9135
+  ],
+  "accuracy": 0.9024
+}

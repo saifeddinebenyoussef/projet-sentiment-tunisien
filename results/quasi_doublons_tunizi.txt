@@ -1,0 +1,4 @@
+=== Quasi-doublons : tunizi (test = 585) — macro-F1 total = 0.7795
+similarité ≥ 0.9:    6 phrases (1.0%) | macro-F1 sans elles = 0.7771
+similarité ≥ 0.8:   12 phrases (2.1%) | macro-F1 sans elles = 0.7748
+similarité ≥ 0.7:   32 phrases (5.5%) | macro-F1 sans elles = 0.7683

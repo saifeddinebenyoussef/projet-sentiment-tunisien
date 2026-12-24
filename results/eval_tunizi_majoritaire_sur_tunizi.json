@@ -1,0 +1,11 @@
+{
+  "model": "tunizi_majoritaire",
+  "test": "tunizi",
+  "n": 585,
+  "macroF1": 0.3268,
+  "IC95": [
+    0.3093,
+    0.3449
+  ],
+  "accuracy": 0.4855
+}

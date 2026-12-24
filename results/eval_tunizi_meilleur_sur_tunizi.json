@@ -1,0 +1,11 @@
+{
+  "model": "tunizi_meilleur",
+  "test": "tunizi",
+  "n": 585,
+  "macroF1": 0.7795,
+  "IC95": [
+    0.7468,
+    0.8103
+  ],
+  "accuracy": 0.7795
+}

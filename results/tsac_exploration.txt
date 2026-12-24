@@ -1,0 +1,25 @@
+=== Exploration : tsac ===
+Répartition des classes par split :
+label    -1     1
+split            
+test   1379  1399
+train  5276  5730
+val     575   593
+
+Longueur (mots) par classe :
+        count  mean   std  min  25%  50%   75%    max
+label                                                
+-1     7230.0   8.2  10.8  1.0  3.0  5.0  10.0  206.0
+ 1     7722.0   6.1   6.5  1.0  3.0  4.0   8.0  208.0
+
+Proportion de textes présentant chaque phénomène :
+                                              positif  négatif
+script arabe                                    0.412    0.531
+chiffres arabizi (3,5,7,9 dans un mot)          0.407    0.277
+lettres allongées (aaa, iii, hhh…)              0.120    0.103
+mots français courants                          0.106    0.003
+négation (mouch, mich, ma...ch, pas, مش, ما)    0.042    0.116
+
+20 mots les plus fréquents (positif) : و, bravo, w, في, ya, يا, برافو, من, <3, الله, ربي, barcha, معلم, rabi, fi, على, :*, تونس, ما, m3alem
+
+20 mots les plus fréquents (négatif) : و, في, w, يا, من, على, ما, لا, ya, الله, ماسط, كان, fi, ملا, maset, mala, تونس, الي, هذا, .

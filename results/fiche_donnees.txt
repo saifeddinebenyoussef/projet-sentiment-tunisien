@@ -1,0 +1,18 @@
+== TUNIZI ==
+  brut : 3000 lignes lisibles, 0 illisibles
+  après dédoublonnage : 2947 (doublons contradictoires : 5)
+  tunizi: 0.0% des textes contiennent du script arabe
+  val: 2 textes retirés car déjà présents dans train (fuite)
+  test: 5 textes retirés car déjà présents dans train (fuite)
+  tunizi_train: 2062 exemples (positifs=1001, négatifs=1061)
+  tunizi_val: 293 exemples (positifs=154, négatifs=139)
+  tunizi_test: 585 exemples (positifs=301, négatifs=284)
+== TSAC ==
+  brut : train=13665, test=3400
+  après dédoublonnage : train=12229 (contradictoires 60), test=3208 (contradictoires 1)
+  tsac: 46.7% des textes contiennent du script arabe
+  val: 55 textes retirés car déjà présents dans train (fuite)
+  test: 430 textes retirés car déjà présents dans train (fuite)
+  tsac_train: 11006 exemples (positifs=5730, négatifs=5276)
+  tsac_val: 1168 exemples (positifs=593, négatifs=575)
+  tsac_test: 2778 exemples (positifs=1399, négatifs=1379)

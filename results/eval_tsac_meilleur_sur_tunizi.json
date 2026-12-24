@@ -1,0 +1,11 @@
+{
+  "model": "tsac_meilleur",
+  "test": "tunizi",
+  "n": 585,
+  "macroF1": 0.7377,
+  "IC95": [
+    0.7037,
+    0.7724
+  ],
+  "accuracy": 0.7385
+}

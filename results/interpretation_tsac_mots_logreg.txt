@@ -1,0 +1,3 @@
+Indices vers NÉGATIF : ماسط, لا, pff, maset, ملا, mala, تافه, masta, malla, tfouh, طحان, امسط, كلب, ماسطه, mamstou, عيب, تفوه, قناه, العار, chay, قله, كان, masit, kalb, تفووه
+Indices vers POSITIF : bravo, برافو, bravoo, معلم, m3alem, rabi, احسن, a7la, جعفور, ja3four, احلي, dima, محلاها, ma7lek, raw3a, ma7leha, te3jebni, برافوو, ربي, تعجبني, a7sen, tayara, روعه, محلاك, tbarkallah
+À vérifier : y a-t-il des noms propres (artistes, animateurs) ? -> biais du corpus à discuter.
